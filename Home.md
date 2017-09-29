@@ -1,6 +1,6 @@
-This project helps to create an environment for experiments with Ansible.
-The vagrant script in this project will start 2 virtual machines master and slave.
-One can connect to master with ssh and experiment, controlling the slave.
+This project helps to create an environment for experiments with Ansible.  <br>
+The vagrant script in this project will start 2 virtual machines master and slave.  <br>
+One can connect to master with ssh and experiment, controlling the slave.  <br>
 
 
 1. install vagrant if not installed
